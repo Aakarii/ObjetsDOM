@@ -1,0 +1,44 @@
+* {
+    margin: 0 ;
+    padding : 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    margin: 16px;
+    padding : 16px;
+    color: #010142;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+#lesPlanetes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 200px;
+    border: 1px solid #010142;
+    border-radius: 6px;
+    display: inline-block;
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h2 {
+    color: #000000;
+    font-size: 16px;
+    margin: 12px;
+}
